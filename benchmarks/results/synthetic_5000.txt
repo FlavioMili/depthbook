@@ -1,0 +1,10 @@
+workload: synthetic, 20000 events, 427653 level updates (21.4/event), snapshot 5000+5000 levels, 3 passes, mode=apply+top, TSC 1.996 GHz
+latency: per event, warm (same events replayed each pass), incl. a 10.0 ns timer bracket
+throughput (ns/lvl, Mev/s, Mlvl/s): separate passes timed per pass, no per-event timer
+heap: book-only malloc'd bytes after loading the snapshot (B/lvl per live level)
+structure              p50 ns      p90      p99    p99.9       max     mean  ns/lvl cyc/lvl      Mev/s     Mlvl/s  heap KiB  B/lvl  allocs
+std::map                  962     2735     5009     7203     16160     1274   58.07   279.6       0.81       17.2     624.9   64.0  317796
+std::flat_map             822     2415     4649     7003     32300     1111   50.79   243.4       0.92       19.7     193.0   19.8       0
+blocks 64                 431     1102     1964     2855     16230      542   23.98   114.8       1.95       41.7     806.6   82.6       0
+ladder 2^14+blocks        250      641     1152     2384      3767      317   13.91    66.9       3.36       71.9    1066.7  109.2       0
+ladder 2^16+blocks        180      431      761     1302     10820      224   10.18    49.2       4.59       98.2    1846.7  189.1       0

@@ -1,0 +1,18 @@
+Checks: >
+  -*,
+  clang-analyzer-*,
+  bugprone-*,
+  performance-*,
+  modernize-*,
+  -bugprone-throwing-static-initialization,
+  -modernize-use-std-print,
+  -modernize-use-trailing-return-type,
+  -modernize-use-designated-initializers,
+  -modernize-avoid-c-arrays,
+  -bugprone-signed-bitwise,
+  -bugprone-random-generator-seed,
+  -bugprone-easily-swappable-parameters
+HeaderFilterRegex: '^.*/(src|tests|benchmarks)/.*'
+ExcludeHeaderFilterRegex: '^.*/build[^/]*/_deps/.*|^/usr/.*'
+CheckOptions:
+  bugprone-easily-swappable-parameters.MinimumLength: 3

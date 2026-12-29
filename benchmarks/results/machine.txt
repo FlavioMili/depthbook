@@ -1,0 +1,10 @@
+date: 2026-12-27T20:46:06+01:00
+host cpu: AMD Ryzen AI 7 350 w/ Radeon 860M
+pinned cpu: 2 (max 5090910 kHz)
+governor: performance
+platform profile: performance
+ac online: 0
+thermal (mC): 52000 94000 20000 
+compiler: c++ (GCC) 16.2.1 20260810
+kernel: 7.3.9-arch1-1
+capture sha256: a57f9b40fdb8eb5e

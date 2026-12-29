@@ -1,0 +1,59 @@
+-------------------------------------------------------------------------------------------
+Benchmark                                 Time             CPU   Iterations UserCounters...
+-------------------------------------------------------------------------------------------
+BM_Decimal_SWAR_mean                   3.58 ns         3.58 ns            3 items_per_second=279.394M/s
+BM_Decimal_SWAR_median                 3.58 ns         3.58 ns            3 items_per_second=279.608M/s
+BM_Decimal_SWAR_stddev                0.009 ns        0.009 ns            3 items_per_second=708.078k/s
+BM_Decimal_SWAR_cv                     0.26 %          0.25 %             3 items_per_second=0.25%
+BM_Decimal_General_mean                6.90 ns         6.89 ns            3 items_per_second=145.101M/s
+BM_Decimal_General_median              6.91 ns         6.89 ns            3 items_per_second=145.041M/s
+BM_Decimal_General_stddev             0.014 ns        0.014 ns            3 items_per_second=295.45k/s
+BM_Decimal_General_cv                  0.21 %          0.20 %             3 items_per_second=0.20%
+BM_Parse_Fast_mean                      738 ns          735 ns            3 bytes_per_second=5.94024Gi/s items_per_second=1.3603M/s
+BM_Parse_Fast_median                    727 ns          725 ns            3 bytes_per_second=6.02374Gi/s items_per_second=1.37943M/s
+BM_Parse_Fast_stddev                   20.5 ns         19.5 ns            3 bytes_per_second=158.515Mi/s items_per_second=35.4488k/s
+BM_Parse_Fast_cv                       2.78 %          2.65 %             3 bytes_per_second=2.61% items_per_second=2.61%
+BM_Parse_Simdjson_mean                 3413 ns         3401 ns            3 bytes_per_second=1.28443Gi/s items_per_second=294.009k/s
+BM_Parse_Simdjson_median               3413 ns         3407 ns            3 bytes_per_second=1.28224Gi/s items_per_second=293.508k/s
+BM_Parse_Simdjson_stddev               1.25 ns         11.8 ns            3 bytes_per_second=4.56949Mi/s items_per_second=1.02145k/s
+BM_Parse_Simdjson_cv                   0.04 %          0.35 %             3 bytes_per_second=0.35% items_per_second=0.35%
+BM_Snapshot/map/5000_mean            288337 ns       287687 ns            3 items_per_second=34.7726M/s
+BM_Snapshot/map/5000_median          285063 ns       284406 ns            3 items_per_second=35.161M/s
+BM_Snapshot/map/5000_stddev            6918 ns         6772 ns            3 items_per_second=807.991k/s
+BM_Snapshot/map/5000_cv                2.40 %          2.35 %             3 items_per_second=2.32%
+BM_Snapshot/flat_map/5000_mean      1832808 ns      1827680 ns            3 items_per_second=5.47151M/s
+BM_Snapshot/flat_map/5000_median    1831257 ns      1826125 ns            3 items_per_second=5.47608M/s
+BM_Snapshot/flat_map/5000_stddev       7613 ns         9051 ns            3 items_per_second=27.0615k/s
+BM_Snapshot/flat_map/5000_cv           0.42 %          0.50 %             3 items_per_second=0.49%
+BM_Snapshot/blocks64/5000_mean        22794 ns        22732 ns            3 items_per_second=439.948M/s
+BM_Snapshot/blocks64/5000_median      22756 ns        22718 ns            3 items_per_second=440.173M/s
+BM_Snapshot/blocks64/5000_stddev        318 ns          294 ns            3 items_per_second=5.68298M/s
+BM_Snapshot/blocks64/5000_cv           1.39 %          1.29 %             3 items_per_second=1.29%
+BM_Snapshot/ladder14/5000_mean        22533 ns        22500 ns            3 items_per_second=444.457M/s
+BM_Snapshot/ladder14/5000_median      22520 ns        22486 ns            3 items_per_second=444.713M/s
+BM_Snapshot/ladder14/5000_stddev        141 ns          140 ns            3 items_per_second=2.76708M/s
+BM_Snapshot/ladder14/5000_cv           0.63 %          0.62 %             3 items_per_second=0.62%
+BM_Snapshot/ladder16/5000_mean        21081 ns        21043 ns            3 items_per_second=475.213M/s
+BM_Snapshot/ladder16/5000_median      21080 ns        21042 ns            3 items_per_second=475.248M/s
+BM_Snapshot/ladder16/5000_stddev       6.05 ns         6.11 ns            3 items_per_second=137.999k/s
+BM_Snapshot/ladder16/5000_cv           0.03 %          0.03 %             3 items_per_second=0.03%
+BM_Iterate/map/5000_mean              11158 ns        11144 ns            3 items_per_second=448.69M/s
+BM_Iterate/map/5000_median            11162 ns        11148 ns            3 items_per_second=448.525M/s
+BM_Iterate/map/5000_stddev             10.1 ns         10.1 ns            3 items_per_second=406.777k/s
+BM_Iterate/map/5000_cv                 0.09 %          0.09 %             3 items_per_second=0.09%
+BM_Iterate/flat_map/5000_mean          1005 ns         1004 ns            3 items_per_second=4.98049G/s
+BM_Iterate/flat_map/5000_median        1005 ns         1004 ns            3 items_per_second=4.98043G/s
+BM_Iterate/flat_map/5000_stddev       0.069 ns        0.087 ns            3 items_per_second=432.2k/s
+BM_Iterate/flat_map/5000_cv            0.01 %          0.01 %             3 items_per_second=0.01%
+BM_Iterate/blocks64/5000_mean           588 ns          588 ns            3 items_per_second=8.50839G/s
+BM_Iterate/blocks64/5000_median         588 ns          587 ns            3 items_per_second=8.51165G/s
+BM_Iterate/blocks64/5000_stddev        1.57 ns         1.55 ns            3 items_per_second=22.3619M/s
+BM_Iterate/blocks64/5000_cv            0.27 %          0.26 %             3 items_per_second=0.26%
+BM_Iterate/ladder14/5000_mean           984 ns          983 ns            3 items_per_second=5.08895G/s
+BM_Iterate/ladder14/5000_median         984 ns          982 ns            3 items_per_second=5.09048G/s
+BM_Iterate/ladder14/5000_stddev        2.48 ns         2.50 ns            3 items_per_second=12.9435M/s
+BM_Iterate/ladder14/5000_cv            0.25 %          0.25 %             3 items_per_second=0.25%
+BM_Iterate/ladder16/5000_mean          2226 ns         2223 ns            3 items_per_second=2.24947G/s
+BM_Iterate/ladder16/5000_median        2225 ns         2222 ns            3 items_per_second=2.24995G/s
+BM_Iterate/ladder16/5000_stddev        4.79 ns         4.79 ns            3 items_per_second=4.84931M/s
+BM_Iterate/ladder16/5000_cv            0.22 %          0.22 %             3 items_per_second=0.22%
